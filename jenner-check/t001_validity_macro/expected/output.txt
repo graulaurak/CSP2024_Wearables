@@ -1,0 +1,33 @@
+                                               Validity Criteria minbymin
+
+                                                   The FREQ Procedure
+
+                           Cumulative
+delete        Frequency    Frequency
+----------------------------------------
+First/Last           10           10
+
+                               Cumulative
+delete2           Frequency    Frequency
+--------------------------------------------
+Less than 1200           10           10
+
+Table of delete by delete2
+
+Frequency
+
+delete     |Less than 1200 |          Total
+-----------+---------------+---------------
+First/Last |            10 |             10
+-----------+---------------+---------------
+Total      |            10 |             10
+
+person  timepoint  n_days  ndays_lt1200  ndays_lt13608  nvaliddays1200
+------  ---------  ------  ------------  -------------  --------------
+P001            1       2             2              2               0
+P001            2       1             1              1               0
+P002            1       2             2              2               0
+P002            2       2             2              2               0
+P003            1       2             2              2               0
+P003            2       1             1              1               0
+

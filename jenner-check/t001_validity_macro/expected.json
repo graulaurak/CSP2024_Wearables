@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T11:20:04Z",
+  "_captured_run_id": "r_2207264800ef434f99f95999fcec59b8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pl_minbymin (10 rows, 7 columns).",
+    "NOTE: Table counts_minbymin created.",
+    "NOTE: PROC PRINT completed: 6 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

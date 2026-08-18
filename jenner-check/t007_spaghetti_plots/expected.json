@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T11:27:36Z",
+  "_captured_run_id": "r_289851ce58a6444ea64875126a838fc2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote analysis_data (16 rows, 4 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/Spaghetti_steps.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T11:21:51Z",
+  "_captured_run_id": "r_1ff4c398fc004df5b3c29361710321fd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote test (10 rows, 6 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: PROC SGPANEL output written to: ./ods_output/METm-MinbyMin.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

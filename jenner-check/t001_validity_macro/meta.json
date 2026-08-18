@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_validity_macro",
+  "source_file": "Sample Programs/CSP2024_Program2_Validity.sas",
+  "source_blob_sha": "f9210a296c7a8af0e4df752a358c695d3786b058",
+  "source_commit": "e24d0b6435778270b69ab33164a106a56a36991b",
+  "notes": "The %validity macro (wear-time validity flags via PROC SQL rollups + PROC FREQ) had no caller in the repo. Added a caller plus 16 rows of mock minute-by-minute wearable data (person/timepoint/date/time/minute/nonwear) matching the macro's documented parameters; macro body copied unmodified from source."
+}

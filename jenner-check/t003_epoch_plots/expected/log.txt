@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA raw_sample
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote raw_sample (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA test
+
+
+NOTE: Read 10 rows from raw_sample.
+NOTE: Wrote test (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=test
+
+NOTE: Read 10 rows from test.
+NOTE: Wrote test (10 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SGPLOT data=test
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC SGPANEL data=test
+
+NOTE: PROC SGPANEL output written to: ./ods_output/StepCount-MinbyMin.svg
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC SGPANEL data=test
+
+NOTE: PROC SGPANEL output written to: ./ods_output/METm-MinbyMin.svg

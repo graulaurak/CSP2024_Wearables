@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T11:20:37Z",
+  "_captured_run_id": "r_85d845f3a7b946ea806e3d1cd4cd7649",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pa_min (14 rows, 12 columns).",
+    "NOTE: Table dl_pa_min created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

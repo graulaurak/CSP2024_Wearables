@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA newdata
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote newdata (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table wide created.
+NOTE: PROC SQL statement used.
+NOTE: DATA wide
+
+
+NOTE: Read 5 rows from wide.
+NOTE: Wrote wide (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=wide
+
+NOTE: Read 5 rows from wide.
+NOTE: Wrote wide (5 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA wide
+
+
+NOTE: Read 5 rows from wide.
+NOTE: Wrote wide (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC SGPLOT data=wide
+
+NOTE: PROC SGPLOT output written to: ./ods_output/Waterfall_weight.svg
+NOTE: ODS Graphics is OFF.

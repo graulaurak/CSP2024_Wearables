@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA minbymin
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote minbymin (16 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table minbymin_step1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table minbymin_step2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA minbymin_step3
+
+
+NOTE: Read 16 rows from minbymin_step2.
+NOTE: Wrote minbymin_step3 (16 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=minbymin_step3
+
+NOTE: 6 duplicate observations were deleted.
+NOTE: Read 16 rows from minbymin_step3.
+NOTE: Wrote pl_minbymin (10 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Validity Criteria minbymin.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table counts_minbymin created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=counts_minbymin
+
+NOTE: PROC PRINT completed: 6 observations printed, 6 variables
