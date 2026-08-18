@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_spaghetti_plots",
+  "source_file": "Sample Programs/CSP2024_Program8_SpaghettiPlots.sas",
+  "source_blob_sha": "53ecf57fbbdf9bec112044e5598a4ecc5f7902b4",
+  "source_commit": "e24d0b6435778270b69ab33164a106a56a36991b",
+  "notes": "Original reads raw.analysis_data from a hardcoded OneDrive path not present in the repo and writes plots to a hardcoded gpath. Swapped in 16 rows of mock clean_id/randomized_group/week/avg_steps data with the same columns, dropped the fixed gpath. The script's own teaching structure -- the %pasta macro redefined four times, each call progressively adding XAXIS values, axis labels, and a randomized-group overlay -- runs unmodified from source."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T11:22:33Z",
+  "_captured_run_id": "r_b9f6be6829c74df6916057a7bff520a1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote graphs (16 rows, 2 columns).",
+    "NOTE: PROC SGPANEL output written to: ./ods_output/Dist_steps.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

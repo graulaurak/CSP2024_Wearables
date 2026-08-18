@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_epoch_plots",
+  "source_file": "Sample Programs/CSP2024_Program4_EpochPlots.sas",
+  "source_blob_sha": "56ec535047d22239b0b1533930d7e77a8eb6fe10",
+  "source_commit": "e24d0b6435778270b69ab33164a106a56a36991b",
+  "notes": "Original reads raw.sample_min_by_min from a hardcoded OneDrive path not present in the repo and writes plots to a hardcoded local gpath. Swapped in 10 rows of mock minute-by-minute datetime/METs/stepcount data with the same columns, dropped the fixed gpath (ODS Graphics still renders SVG/PNG). Added a PROC SORT before the BY-group SGPLOT (SAS requires sorted input for BY-group processing; the original script omits it and would itself require sorted input in real SAS). datepart/timepart derivation, the date filter, the per-date SGPLOT series, and the paneled %minfig macro (SGPANEL + LOESS) all run unmodified from source."
+}

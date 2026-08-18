@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_pa_macro",
+  "source_file": "Sample Programs/CSP2024_Program3_PA.sas",
+  "source_blob_sha": "dd43961fa470064c7110cf92f401f5d430268f2e",
+  "source_commit": "e24d0b6435778270b69ab33164a106a56a36991b",
+  "notes": "The %pa macro (MET-based sedentary/LPA/MPA/VPA/MVPA classification + day-level rollup) had no caller in the repo. Added a caller plus 14 rows of mock minute-level MET/step data matching the macro's documented parameters; macro body copied unmodified from source."
+}

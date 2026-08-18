@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_distributions",
+  "source_file": "Sample Programs/CSP2024_Program5_Distributions.sas",
+  "source_blob_sha": "1ffa462cb19a17eac3f5f7201dfc64e68091c573",
+  "source_commit": "e24d0b6435778270b69ab33164a106a56a36991b",
+  "notes": "Original reads raw.analysis_data from a hardcoded OneDrive path not present in the repo and writes plots to a hardcoded gpath. Swapped in 16 rows of mock week/avg_steps data with the same columns, dropped the fixed gpath. The %dist macro (PROC SGPANEL histogram paneled by week) runs unmodified from source."
+}

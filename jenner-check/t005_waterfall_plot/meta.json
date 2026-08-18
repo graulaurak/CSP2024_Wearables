@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_waterfall_plot",
+  "source_file": "Sample Programs/CSP2024_Program6_WaterfallPlot.sas",
+  "source_blob_sha": "039054cefab5789f99bc08e5b847c781ddf3cee0",
+  "source_commit": "e24d0b6435778270b69ab33164a106a56a36991b",
+  "notes": "Original reads raw.newdata from a hardcoded OneDrive path not present in the repo and writes plots to a hardcoded gpath. Swapped in 10 rows of mock clean_id/week/new_group/weight_kg data with the same columns, dropped the fixed gpath. The baseline/52-week self-join, percent weight change calc, descending sort, and %pasta waterfall macro (PROC SGPLOT vbar) all run unmodified from source."
+}

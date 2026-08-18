@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T11:23:19Z",
+  "_captured_run_id": "r_0b4e771ceaf549f9890f3ad6388a24e7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table wide created.",
+    "NOTE: Wrote wide (5 rows, 6 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/Waterfall_weight.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

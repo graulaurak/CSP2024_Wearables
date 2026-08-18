@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA minlevel
+
+NOTE: Processing inline DATALINES (14 lines)
+
+NOTE: Read 14 rows from DATALINES.
+NOTE: Wrote minlevel (14 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pa_min
+
+
+NOTE: Read 14 rows from minlevel.
+NOTE: Wrote pa_min (14 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table dl_pa_min created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=dl_pa_min
+
+NOTE: PROC PRINT completed: 4 observations printed, 10 variables

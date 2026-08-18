@@ -1,0 +1,15 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA graphs
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote graphs (16 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC SGPANEL data=graphs
+
+NOTE: PROC SGPANEL output written to: ./ods_output/Dist_steps.svg
+NOTE: ODS Graphics is OFF.
